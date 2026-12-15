@@ -21,6 +21,14 @@
   <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
   [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
 
+## My contributions
+
+This fork of [MohamedMedan1/restaurant-reservation-api](https://github.com/MohamedMedan1/restaurant-reservation-api) is where I worked on the API. Three commits are mine:
+
+- [Categories module](https://github.com/Ramymohamed1/restaurant-reservation-api/commit/c25af441) - `feat: implement categories module`: a full NestJS categories module (entity, DTOs, service, controller) wired into the app, with the Cloudinary upload setup it needs.
+- [Reservation update, delete and real-time notifications](https://github.com/Ramymohamed1/restaurant-reservation-api/commit/7fa35638) - `feat: implement reservation update, delete, and real-time gateway notifications`: PATCH and DELETE endpoints on reservations, and the WebSocket gateway emitting update and delete events to connected clients.
+- [Time slot and availability fix](https://github.com/Ramymohamed1/restaurant-reservation-api/commit/4cb843dc) - `fix time slot and reservation availability logic`: corrected slot generation and the availability check so already booked slots are excluded.
+
 ## Description
 
 [Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
